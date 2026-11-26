@@ -9644,7 +9644,6 @@
                            <dynam xml:id="d1614kje" extender="false" place="below" staff="17" tstamp="1.000000">
                               <rend xml:id="rxabyt9" fontstyle="italic">cresc.</rend>
                            </dynam>
-                           <slur xml:id="smv86m6" curvedir="below" endid="#n165tmnf" startid="#nxncspq"/>
                            <dir xml:id="dvrzk8e" place="above" staff="20" tstamp="1.000000">
                               <rend xml:id="rbl47gn" fontstyle="normal">arco</rend>
                            </dir>
@@ -9853,7 +9852,6 @@
                                  <rest xml:id="r3s7j4a" dur="4"/>
                               </layer>
                            </staff>
-                           <slur xml:id="s1gwguhq" curvedir="below" endid="#numi87t" startid="#ndetisl"/>
                            <slur xml:id="sxdabyx" curvedir="above" endid="#n1u56g3q" startid="#n1buddq2"/>
                            <tie xml:id="tie-0000000191226051" curvedir="above" endid="#n7ed3hr" startid="#n1wg1zxv"/>
                            <tie xml:id="tie-0000000065241039" endid="#n1cdc1fv" startid="#nlfbp33"/>
@@ -10102,7 +10100,6 @@
                            <slur xml:id="s1el124u" curvedir="below" endid="#n2axez4" startid="#n11xykm7"/>
                            <dynam xml:id="d18w8sua" place="below" staff="10" tstamp="2.000000" val="49">p</dynam>
                            <slur xml:id="sz535ww" curvedir="below" endid="#n43oqfd" startid="#nhkq9nz"/>
-                           <slur xml:id="shiyod9" curvedir="below" endid="#n284vyh" startid="#n1yctuz0"/>
                            <slur xml:id="s1b96xci" curvedir="above" endid="#nzj9var" startid="#njqp1a9"/>
                            <slur xml:id="sto0urn1" endid="#nsikdop" staff="4" startid="#n7gc70v"/>
                         </measure>
@@ -10335,7 +10332,6 @@
                               </layer>
                            </staff>
                            <slur xml:id="s1uvxoh1" curvedir="above" endid="#n1685o02" startid="#n1eoafj7"/>
-                           <slur xml:id="sa7hezp" curvedir="below" endid="#nzvvkn7" startid="#n155v53d"/>
                            <slur xml:id="s10tpct9" curvedir="above" endid="#n116r96f" startid="#n1ugwmb"/>
                         </measure>
                         <pb xml:id="purhv75"/>
@@ -10536,7 +10532,6 @@
                            </dir>
                            <dynam xml:id="d1q9ca6a" place="below" staff="12" tstamp="1.000000" val="49">p</dynam>
                            <tie xml:id="tvo9gq" endid="#njgszve" startid="#n1i72a2v"/>
-                           <slur xml:id="seet0i8" curvedir="below" endid="#nwsis4n" startid="#n1xx3dg2"/>
                            <slur xml:id="s10tre1n" curvedir="above" endid="#ngn6nw2" startid="#nrmgaik"/>
                            <slur xml:id="snyujdg1" endid="#nblb2or" staff="1" startid="#n1a4s4n5"/>
                            <slur xml:id="s8i2tz61" curvedir="below" endid="#nn17y7y" staff="3 " startid="#n1gslna1"/>
@@ -10753,7 +10748,6 @@
                            <hairpin xml:id="h1a6ocg5" form="cres" place="below" staff="17" tstamp="1.000000" tstamp2="2m+3.5000" vgrp="11"/>
                            <hairpin xml:id="h1pbbizx" form="cres" place="below" staff="18" tstamp="2.000000" tstamp2="2m+3.5000" vgrp="12"/>
                            <hairpin xml:id="haxkzq3" form="cres" place="below" staff="19" tstamp="1.000000" tstamp2="2m+3.5000" vgrp="13"/>
-                           <slur xml:id="s63jwwq" curvedir="below" endid="#nz94dbh" startid="#n1y0o76r"/>
                            <hairpin xml:id="h1iid4im" form="cres" place="below" staff="20" tstamp="2.000000" tstamp2="2m+3.5000" vgrp="14"/>
                            <slur xml:id="s1099nc9" curvedir="above" endid="#n14jekqb" startid="#nkd4wxk"/>
                            <hairpin xml:id="h15ktoje" form="cres" place="below" staff="21" tstamp="1.000000" tstamp2="2m+1.5000" vgrp="15"/>
@@ -11038,7 +11032,6 @@
                            <slur xml:id="s1lax82e" curvedir="above" endid="#n1ijchd9" startid="#n5yj2tf"/>
                            <hairpin xml:id="h1n0f2ye" form="cres" place="below" staff="12" tstamp="2.000000" tstamp2="1m+3.5000" vgrp="10"/>
                            <slur xml:id="s1ghxq2r" curvedir="above" endid="#n12ee605" startid="#n1z0pmos"/>
-                           <slur xml:id="szti2tc" curvedir="below" endid="#n1a40zgp" startid="#n787u8o"/>
                            <slur xml:id="s1rqxnwq" curvedir="above" endid="#n13bd86x" startid="#n1o124hr"/>
                         </measure>
                         <measure xml:id="m1rd3m0e" n="54">
@@ -11311,7 +11304,6 @@
                                  <rest xml:id="r1hm4ts1" dur="4"/>
                               </layer>
                            </staff>
-                           <slur xml:id="s165kpo0" curvedir="below" endid="#nmyq616" startid="#n1n47h0m"/>
                            <slur xml:id="s1j00ba8" curvedir="above" endid="#n1yjyfhi" startid="#n1ob5fg5"/>
                            <slur xml:id="s731qnz2" endid="#ne8g19n" staff="3 " startid="#nwxcszy"/>
                         </measure>
@@ -28198,7 +28190,6 @@
                            </staff>
                            <slur xml:id="s1vpganb" curvedir="above" endid="#nq5pscw" startid="#n1ymg6ka"/>
                            <slur xml:id="s87ort" curvedir="above" endid="#nq764sp" startid="#nln8a47"/>
-                           <slur xml:id="s1o1gfo6" curvedir="below" endid="#n1je1yhr" startid="#nwpuvt9"/>
                            <slur xml:id="s1bpvvr8" curvedir="above" endid="#nve7c1t" startid="#n14wf5dq"/>
                         </measure>
                      </section>
@@ -35229,7 +35220,6 @@
                            </staff>
                            <trill xml:id="tiuz0j5" n="1" staff="1" startid="#ng52hi3"/>
                            <trill xml:id="t15wrsdd" n="1" staff="2" startid="#n10gkt6l"/>
-                           <trill xml:id="t1rl7s7d" extender="true" n="1" staff="3" startid="#cn8h2ap" tstamp2="0m+3.0000"/>
                            <trill xml:id="tj7aep8" n="2" staff="5" startid="#n1p7xnml"/>
                            <trill xml:id="t1mio9mi" n="2" staff="6" startid="#n1lpyc69"/>
                            <trill xml:id="to280qe" n="2" place="below" staff="6" startid="#n1lpyc69"/>
@@ -56655,7 +56645,6 @@
                         <dir xml:id="d3ox85r" place="above" staff="15" tstamp="1.000000">
                            <rend xml:id="rd06ri5" fontstyle="normal">Pauken</rend>
                         </dir>
-                        <slur xml:id="s9t09zl" curvedir="below" endid="#n1lv0klk" startid="#n7fpq3q"/>
                         <dir xml:id="d1tljabn" place="above" staff="20" tstamp="1.000000">
                            <rend xml:id="rtrfzwz" fontstyle="normal">arco</rend>
                         </dir>
@@ -56865,7 +56854,6 @@
                               <rest xml:id="r1n893z8" dur="4"/>
                            </layer>
                         </staff>
-                        <slur xml:id="s1s9ydo0" curvedir="below" endid="#n14505z5" startid="#n3fxooy"/>
                         <slur xml:id="s1utuapv" curvedir="above" endid="#n1g65ctt" startid="#n1nihdcv"/>
                         <tie xml:id="tie-0000000306235566" endid="#n8xueb2" startid="#n1oclozi"/>
                         <tie xml:id="tie-0000000537146557" endid="#n13j3wj" startid="#neu7g21"/>
@@ -57114,7 +57102,6 @@
                         <slur xml:id="s1b89zyz" curvedir="below" endid="#n1brke4" startid="#n1uwol0r"/>
                         <dynam xml:id="dp596g2" place="below" staff="10" tstamp="2.000000" val="49">p</dynam>
                         <slur xml:id="sdklcli" curvedir="below" endid="#n1jd4o0j" startid="#nql7tdy"/>
-                        <slur xml:id="s1kpzkhy" curvedir="below" endid="#n10bp4gk" startid="#n19sf34w"/>
                         <slur xml:id="s1i1jteg" curvedir="above" endid="#njdxzwc" startid="#nz13rns"/>
                         <slur xml:id="sz3wg0l1" endid="#nr4be4v" staff="4" startid="#nve6bwo"/>
                      </measure>
@@ -57346,7 +57333,6 @@
                               <rest xml:id="r8j1m30" dur="4"/>
                            </layer>
                         </staff>
-                        <slur xml:id="sqqqylt" curvedir="below" endid="#nwsxu8d" startid="#n1a0l1op"/>
                         <slur xml:id="s1b5gwp2" curvedir="above" endid="#nat919u" startid="#n1osxo40"/>
                         <slur xml:id="scwnst71" endid="#n1xi9k8d" staff="2" startid="#n1t708fu"/>
                      </measure>
@@ -57541,7 +57527,6 @@
                         </dir>
                         <hairpin xml:id="hby1h07" form="cres" place="below" staff="20" tstamp="1.000000" tstamp2="1m+3.5000"/>
                         <tie xml:id="t1j1qxdp" endid="#n1w567wq" startid="#n10zzwmv"/>
-                        <slur xml:id="s1pr14rc" curvedir="below" endid="#n1acirh3" startid="#n1tbpcjc"/>
                         <slur xml:id="s3ucgwb" curvedir="above" endid="#n1kbtdhv" startid="#n2ycafe"/>
                         <hairpin xml:id="hcwwaqq" form="cres" place="below" staff="21" tstamp="1.000000" tstamp2="3m+1.5000" vgrp="11"/>
                         <slur xml:id="sjckalx1" endid="#n67h3t8" staff="1 " startid="#nwp3vr3"/>
@@ -57759,7 +57744,6 @@
                         <hairpin xml:id="h1sreav5" form="cres" place="below" staff="17" tstamp="1.000000" tstamp2="2m+3.5000" vgrp="10"/>
                         <hairpin xml:id="h86x589" form="cres" place="below" staff="18" tstamp="2.000000" tstamp2="2m+3.5000"/>
                         <hairpin xml:id="hpih1uh" form="cres" place="below" staff="19" tstamp="1.000000" tstamp2="2m+3.5000" vgrp="9"/>
-                        <slur xml:id="s1hd2csp" curvedir="below" endid="#ncs32ah" startid="#nt5882"/>
                         <slur xml:id="sfdgsep" curvedir="above" endid="#n1f2obwu" startid="#n1h6qpgg"/>
                         <tie xml:id="tie-0000000105552542" endid="#n2q7ggr" startid="#nxynae1"/>
                         <tie xml:id="tie-0000000058245402" endid="#ntd3k34" startid="#n1jbgibq"/>
@@ -58034,7 +58018,6 @@
                         <hairpin xml:id="hhu6rb0" form="cres" place="below" staff="11" tstamp="2.000000" tstamp2="1m+3.5000" vgrp="8"/>
                         <slur xml:id="s1ocayc8" curvedir="above" endid="#n1e8rp3q" startid="#n5mox0i"/>
                         <slur xml:id="ssvgs7t" curvedir="above" endid="#nii1jo8" startid="#n1qvu2ab"/>
-                        <slur xml:id="s1wjwi2c" curvedir="below" endid="#ncyzorn" startid="#nh4r6kb"/>
                         <slur xml:id="s19tivk0" curvedir="above" endid="#n17r9d9i" startid="#n1on85e8"/>
                      </measure>
                      <pb xml:id="pel8hvd"/>
@@ -58300,7 +58283,6 @@
                               <rest xml:id="r1q2pjwq" dur="4"/>
                            </layer>
                         </staff>
-                        <slur xml:id="s47omdr" curvedir="below" endid="#n1ebz828" startid="#n13ebi9e"/>
                         <slur xml:id="sfy6ok3" curvedir="above" endid="#n177c4q0" startid="#nzvwb5q"/>
                         <slur xml:id="sgp3xuh1" endid="#n12noelr" staff="9 " startid="#nmejwif"/>
                      </measure>
