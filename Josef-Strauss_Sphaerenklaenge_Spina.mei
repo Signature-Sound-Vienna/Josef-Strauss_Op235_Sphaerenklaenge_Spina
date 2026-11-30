@@ -25,7 +25,7 @@
                <name xml:id="name-1jl93na">Verovio</name>
                <p xml:id="p-1n1fhht">Transcoded from MusicXML</p>
             </application>
-            <application xml:id="afvv1kh1" enddate="2026-11-26T15:41:52" startdate="2023-03-02T10:09:54" version="1.6.3">
+            <application xml:id="afvv1kh1" enddate="2026-11-30T10:02:00" startdate="2023-03-02T10:09:54" version="1.6.4">
                <name xml:id="nbo5cyj1">mei-friend</name>
                <p xml:id="pwgvbat2">First edit by mei-friend 0.8.5, 28 Feb 2023.</p>
             </application>
@@ -6284,6 +6284,11 @@
                   <section xml:id="Walzer1">
                      <expansion xml:id="Walzer1-withRep-woDalSegno" plist="#Walzer1-A #Walzer1-B #Walzer1-B-ending1 #Walzer1-B #Walzer1-B-ending3"/>
                      <section xml:id="Walzer1-A">
+                        <scoreDef xml:id="sbak5441">
+                           <staffGrp xml:id="slhph7p2">
+                              <staffDef xml:id="sowx96f1" n="2" trans.diat="7" trans.semi="12"/>
+                           </staffGrp>
+                        </scoreDef>
                         <measure xml:id="m1rii4sa" n="27">
                            <staff xml:id="s1geh73v" n="1">
                               <layer xml:id="lk0nad4" n="1">
